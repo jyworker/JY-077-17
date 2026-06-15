@@ -1,0 +1,10 @@
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/EWalletApplicationTests.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/degradation/CacheFallbackStoreTest.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/degradation/DegradationManagerTest.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/degradation/ServiceDegradedExceptionTest.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/service/AuthServiceTest.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/service/RoleServiceTest.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/service/TransactionServiceTest.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/service/TypeServiceTest.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/service/UserServiceTest.java
+/home/jiangyong/ws/bytedance/solo0601/JY-077/JY-077-17/backend/src/test/java/com/github/yildizmy/service/WalletServiceTest.java
